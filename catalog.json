@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "status": "unavailable",
+  "collection": {
+    "id": "koleksi-saya",
+    "name": "Koleksi Saya",
+    "visibility": "personal",
+    "description": "Personal catalog of the owner's own applications. No downloads are available yet."
+  },
+  "updatedAt": "2026-12-29",
+  "apps": [
+    {
+      "id": "apps-store",
+      "name": "Apps Store",
+      "packageName": "com.aurora.store",
+      "developer": "Aditya Arta Putra",
+      "description": "Independent personal fork based on Aurora Store 4.8.5 with an iOS-inspired interface. Not an official Aurora Store build.",
+      "license": "GPL-3.0-or-later",
+      "status": "unavailable",
+      "downloadAvailable": false,
+      "versionName": null,
+      "versionCode": 0,
+      "apkSize": null,
+      "sha256": null,
+      "certificateSha256": null,
+      "sourceOffer": "No binary is distributed yet. The corresponding source will be published as a source archive with each signed binary release."
+    }
+  ]
+}

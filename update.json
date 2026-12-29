@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "status": "no_signed_release",
+  "channel": "stable",
+  "app": {
+    "name": "Apps Store",
+    "packageName": "com.aurora.store"
+  },
+  "versionName": null,
+  "versionCode": 0,
+  "apkSize": null,
+  "sha256": null,
+  "certificateSha256": null,
+  "changelog": "No signed release has been published yet.",
+  "publishedAt": null,
+  "yanked": true
+}
